@@ -1,4 +1,9 @@
-# Python & Django Install Step by step
+## Table of Contents  
+>[Français](#français)
+>>[Prérequis](#Prérequis) 
+>[English](#english)  
+
+
 
 # Français
 
