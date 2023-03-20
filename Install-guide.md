@@ -1,7 +1,6 @@
-## Table of Contents  
->[Français](#français)
->>[Prérequis](#Prérequis) 
->[English](#english)  
+# Languages 
+> [Français](#français)   
+> [English](#english)  
 
 
 
